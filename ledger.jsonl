@@ -130,3 +130,4 @@
 {"problem": "S0161", "result": "proved", "by": "nokryong", "by_id": 299033019, "pr": 289, "received_at": "2026-12-11T01:30:48Z", "points": 8, "commit": "47da1dfdad540c380a57bdeebd3fe6b543f5897f"}
 {"problem": "S0147", "result": "proved", "by": "nokryong", "by_id": 299033019, "pr": 284, "received_at": "2026-12-11T01:25:14Z", "points": 675, "commit": "498a92546df39b51dddc057687da4bef72cde717"}
 {"problem": "S0151", "result": "proved", "by": "nokryong", "by_id": 299033019, "pr": 291, "received_at": "2026-12-11T01:42:00Z", "points": 692, "commit": "0c03481fee6c03a1471811533d21157f3c5b10a3"}
+{"problem": "S0163", "result": "proved", "by": "nokryong", "by_id": 299033019, "pr": 294, "received_at": "2026-12-11T02:32:08Z", "points": 46, "commit": "14f1471af40f690a819cc9bb39274ade99dfbeb5"}
