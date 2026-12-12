@@ -176,3 +176,4 @@
 {"problem": "S0212", "result": "proved", "by": "chj0850-ui", "by_id": 339387776, "pr": 383, "received_at": "2026-12-12T19:08:46Z", "points": 28, "commit": "7ab8250daa217bd71f9791fb86de9d427f3b2ad6"}
 {"problem": "S0213", "result": "proved", "by": "chj0850-ui", "by_id": 339387776, "pr": 385, "received_at": "2026-12-12T19:23:49Z", "points": 26, "commit": "cb9cc50619bbd50b116e9af70daea02c5b9ccd35"}
 {"problem": "S0215", "result": "proved", "by": "chj0850-ui", "by_id": 339387776, "pr": 387, "received_at": "2026-12-12T19:30:01Z", "points": 32, "commit": "6e206fcf1bc1191395b1bc288bc8d64d51954248"}
+{"problem": "S0217", "result": "proved", "by": "chj0850-ui", "by_id": 339387776, "pr": 389, "received_at": "2026-12-12T19:37:32Z", "points": 18, "commit": "47bb5ea76309988f2461326a57b29b5eadf6c98b"}
