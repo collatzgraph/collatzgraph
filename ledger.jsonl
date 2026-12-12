@@ -172,3 +172,4 @@
 {"problem": "S0208", "result": "proved", "by": "joonseok331park", "by_id": 118784195, "pr": 372, "received_at": "2026-12-12T05:14:33Z", "points": 31, "commit": "66c7bd1b9c682f7a24a861a4a8a1224c8f7b9387"}
 {"problem": "S0210", "result": "proved", "by": "joonseok331park", "by_id": 118784195, "pr": 374, "received_at": "2026-12-12T05:18:42Z", "points": 35, "commit": "313885c4780483b9a1b619939454b013d7c3f83c"}
 {"problem": "S0203", "result": "proved", "by": "joonseok331park", "by_id": 118784195, "pr": 377, "received_at": "2026-12-12T05:37:09Z", "points": 67, "commit": "a3c81260847d8a32e7efae09b1a20af41f777eca"}
+{"problem": "S0158", "result": "proved", "by": "chj0850-ui", "by_id": 339387776, "pr": 381, "received_at": "2026-12-12T18:30:16Z", "points": 2475, "commit": "0fe88e31796c2a554e4f37de46880ce7a8e81a6b"}
