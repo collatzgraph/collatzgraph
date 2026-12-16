@@ -403,3 +403,4 @@
 {"problem": "S0494", "result": "proved", "by": "C6JW", "by_id": 84254337, "pr": 698, "received_at": "2026-12-16T10:27:35Z", "points": 212, "commit": "17ab43e1036f359c477d998bf4a6b6de8868139a"}
 {"problem": "S0506", "result": "proved", "by": "C6JW", "by_id": 84254337, "pr": 699, "received_at": "2026-12-16T10:38:26Z", "points": 88, "commit": "7ebb82af2cc19ac9e75dfdf72978712f4cdcfdd0"}
 {"problem": "S0505", "result": "refuted", "by": "C6JW", "by_id": 84254337, "pr": 701, "received_at": "2026-12-16T10:59:34Z", "points": 109, "commit": "8ec4b73391c1247ad91ad65ea784a10198c42737"}
+{"problem": "S0495", "result": "proved", "by": "C6JW", "by_id": 84254337, "pr": 700, "received_at": "2026-12-16T10:38:27Z", "points": 139, "commit": "dd9d012d82124a2cb28c2e66aa7667be143edefd"}
